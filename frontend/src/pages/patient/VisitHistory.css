@@ -1,0 +1,34 @@
+/* VisitHistory.css */
+.visit-history-container {
+  max-width: 64rem;
+  margin: 2rem auto;
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background: #f2f2f2;
+  border-radius: 0.75rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+.visit-history-title {
+  font-size: 1.875rem;
+  font-weight: 600;
+  color: #89288f;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+.visit-history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.visit-card {
+  background: #fff;
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+  border-left: 8px solid #faa519;
+}
+.visit-card-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #89288f;
+  margin-bottom: 0.5rem;
+}

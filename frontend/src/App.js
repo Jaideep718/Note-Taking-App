@@ -63,7 +63,9 @@ import AppointmentBooking from "./pages/patient/AppointmentBooking";
 import InitialProfile from "./pages/patient/InitialProfileForm";
 import ProfilePage from "./pages/patient/ProfilePage";
 import VisitHistory from "./pages/patient/VisitHistory";
+import DoctorDashboard from "./pages/doctor/DoctorDashboard";
 import "./index.css";
+import PatientAppointments from "./pages/patient/PatientAppointments";
 
 function LoginRedirect() {
   const navigate = useNavigate();
@@ -106,13 +108,12 @@ function App() {
                 <Route path="/" element={<LoginPage />} />
                 <Route path="/login" element={<LoginRedirect />} />
                 <Route path="/initial-profile" element={<InitialProfile />} />
-                <Route
-                  path="/dashboard"
-                  element={<Dashboard />}
-                />
+                <Route path="/dashboard" element={<Dashboard />} />
                 <Route path="/appointment" element={<AppointmentBooking />} />
                 <Route path="/history" element={<VisitHistory />} />
                 <Route path="/profile" element={<ProfilePage />} />
+                <Route path="/docdashboard" element={<DoctorDashboard />} />
+                <Route path="/appointment/99" element={<PatientAppointments/>} />
               </Routes>
             </>
           }

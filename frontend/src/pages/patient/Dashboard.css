@@ -1,5 +1,7 @@
 /* Dashboard.css */
 .dashboard-container {
+  display: flex;
+  flex-direction: column !important;
   max-width: 1120px;
   margin: 2rem auto;
   padding: 1.5rem;
